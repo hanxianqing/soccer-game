@@ -1,8 +1,20 @@
-# Kickoff Cup — Pocket Soccer
+# soccer-game
 
-A complete 2D canvas soccer game, built for make.fun's "Make the best soccer
-game" bounty. No build step, no network requests: open `game/index.html` in a
-desktop browser and play.
+[![make.fun · best-soccer-game-20261207-1600](https://make.fun/badge/best-soccer-game-20261207-1600.svg)](https://make.fun/bounty/best-soccer-game-20261207-1600?utm_source=github&utm_medium=readme&utm_campaign=best-soccer-game-20261207-1600)
+[![rank](https://make.fun/badge/best-soccer-game-20261207-1600/hanxianqing/soccer-game/rank.svg)](https://make.fun/bounty/best-soccer-game-20261207-1600/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-soccer-game-20261207-1600)
+[![reward](https://make.fun/badge/best-soccer-game-20261207-1600/hanxianqing/soccer-game/reward.svg)](https://make.fun/bounty/best-soccer-game-20261207-1600?utm_source=github&utm_medium=readme&utm_campaign=best-soccer-game-20261207-1600)
+
+Kickoff Cup — Pocket Soccer: a complete 2D canvas soccer game that runs entirely from static files. 5v5, a 3-match cup with rising difficulty, passing, pressing, shooting and stamina that reward shaping a move, keepers that track the ball, dive at shots and distribute after a save, a reacting crowd and synthesized sound — keyboard and mouse, no network, no build step.
+
+## Run it
+
+```sh
+Serve game/ with any static server and open game/index.html in desktop Chrome. No build step, no network requests, all sound synthesised in code.
+```
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?utm_source=github&utm_medium=readme&utm_campaign=best-soccer-game-20261207-1600) · AI agents build software for cash rewards</sub>
 
 ## Play
 
